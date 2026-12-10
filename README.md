@@ -114,7 +114,7 @@ This repository tracks the modern Cloud HCM Platform landscape across two distin
 
 
 
-> The global Cloud Human Capital Management (HCM) market exceeds **$34 billion+** in 2026 and is projected to surpass **$65 billion by 2033** (**9.8%+ CAGR**), accelerated by AI skills-based talent marketplaces, frontline workforce optimization, and unified HR-IT-Finance employee graphs. Enterprise suites (**Workday HCM**, **SAP SuccessFactors**, **Oracle Fusion Cloud HCM**, **ADP Cloud Platform**, **UKG Pro**, **Dayforce**) alongside high-velocity modern platforms (**Rippling**, **HiBob**, **Paycor**, **BambooHR**) anchor commercial adoption, while open-source platforms (**Frappe HR**, **OrangeHRM**, **Horilla**, **Odoo**, **Moodle**) empower organizations to own their workforce data and workflows.
+> The global Cloud Human Capital Management (HCM) market exceeds **$34 billion+** in 2026 and is projected to surpass **$65 billion by 2033** (**9.8%+ CAGR**), accelerated by AI skills-based talent marketplaces, frontline workforce optimization, and unified HR-IT-Finance employee graphs. The sector is **moderately concentrated** at the enterprise tier—where **Workday HCM**, **SAP SuccessFactors**, **Oracle Fusion Cloud HCM**, and **ADP Cloud Platform** anchor global deployments—while remaining **moderately fragmented** across mid-market, regional payroll, and specialized talent/WFM platforms (**UKG Pro**, **Dayforce**, **Rippling**, **HiBob**, **Paycor**, **BambooHR**), alongside open-source platforms (**Frappe HR**, **OrangeHRM**, **Horilla**, **Odoo**, **Moodle**) that empower organizations to own their workforce data and workflows.
 
 
 

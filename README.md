@@ -10,7 +10,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Cloud-HCM-Platform/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-HCM-Platform?style=flat-square&color=orange" alt="Issues"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Cloud-HCM-Platform/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-HCM-Platform?style=flat-square&color=green" alt="License"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Cloud-HCM-Platform/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
-  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?style=flat-square&logo=github" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 
@@ -168,15 +168,16 @@ Self-hosted, open-source HRIS, Human Capital Management (HCM), Workforce Managem
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-HCM-Platform&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-HCM-Platform&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-HCM-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-HCM-Platform&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated Cloud HCM Platform directory helpful, please consider:
-- ⭐ **Starring** the repository to help others discover it
-- 🐛 **Opening an issue** for outdated pricing, new platforms, or broken links
+Thank you for exploring **Awesome Cloud HCM Platform**! 🙏 If you find this directory helpful, please consider:
+- ⭐ **Starring** and 🍴 **Forking** the repository
+- 📢 **Sharing** it with your team and HR/engineering community
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
 - 💬 **Joining our [Discord](https://discord.gg/jc4xtF58Ve)** community
 
 ---

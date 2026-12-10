@@ -1,27 +1,16 @@
-# Awesome-Cloud-HCM-Platform
-
-## Top Cloud HCM Platform Tools Ecosystem
-
-
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud HCM Platform Banner" width="100%" />
+</p>
 
 <p align="center">
-
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-  <img src="https://shields.io" alt="Stars"/>
-
-  <img src="https://shields.io" alt="Forks"/>
-
-  <img src="https://shields.io" alt="Issues"/>
-
-  <img src="https://shields.io" alt="License"/>
-
-  <img src="https://shields.io" alt="PRs Welcome"/>
-
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-HCM-Platform/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-HCM-Platform?style=flat-square&color=gold" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-HCM-Platform/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-HCM-Platform?style=flat-square&color=blue" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-HCM-Platform/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-HCM-Platform?style=flat-square&color=orange" alt="Issues"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-HCM-Platform/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-HCM-Platform?style=flat-square&color=green" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-HCM-Platform/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?style=flat-square&logo=github" /></a>
 </p>
 
 
@@ -151,3 +140,57 @@ Below is a detailed comparison of commercial Cloud HCM Platforms across enterpri
 | **[Paycor (Paychex)](https://paycor.com)** | **~$4.1B Acquisition Scale** (Acquired by Paychex, NASDAQ: PAYX) | 🟠 Cloud HCM and payroll platform built specifically for leaders with guided talent development, recruiting, and workforce management. | Core HR, Payroll, Recruiting, Onboarding, Performance, Learning, Compensation & Analytics | **Quote-based** (Tiered Basic, Essential, Core & Complete plans starting ~$12–$22/employee/mo) | **No permanent free tier**; interactive guided product tour and custom quote |
 
 | **[HiBob (Bob)](https://hibob.com)** | **$2.45B Valuation** ($574M+ raised, Series D unicorn) | 🌸 Modern, culture-first cloud HCM designed for mid-sized and multinational companies with global payroll hub and compensation tools. | Core HR, Payroll Hub, Compensation Management, 360° Performance, Engagement, Workforce Planning | **Quote-based** (Starts around **~$12–$20/employee/month** billed annually by module bundle) | **No permanent free tier**; interactive guided demo and custom HRIS evaluation |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Self-hosted, open-source HRIS, Human Capital Management (HCM), Workforce Management (WFM), Learning Management (LMS), Applicant Tracking (ATS), and Identity/Asset lifecycle repositories.
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+| Repository & GitHub Stars | Focus & Core Capabilities | Primary Stack | License |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | 🟣 Full-suite open-source ERP & HRIS with modular Employees, Recruitment, Time Off, Appraisals, Payroll, and Fleet/Expenses. | Python / JS | LGPL-3.0 |
+| **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers) | 🔐 Open-source Identity Provider (IdP) & SCIM/SSO lifecycle companion for automated employee onboarding and app provisioning. | Python / Go | MIT |
+| **[Snipe-IT](https://github.com/snipe/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/snipe/snipe-it?style=social&color=white)](https://github.com/snipe/snipe-it/stargazers) | 💻 Open-source IT asset & equipment lifecycle management integrated with HR onboarding/offboarding workflows. | PHP (Laravel) | AGPL-3.0 |
+| **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) | 🟦 Modern, mobile-ready open-source HR & Payroll platform with leave, attendance, expense claims, shift scheduling, and tax compliance. | Python / Vue | AGPL-3.0 |
+| **[Moodle](https://github.com/moodle/moodle)** [![GitHub stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers) | 🎓 World's leading open-source Learning Management System (LMS) for enterprise compliance training, upskilling, and certifications. | PHP | GPL-3.0 |
+| **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) | ⏱️ Open-source time-tracking, timesheet approvals, project billing, and workforce attendance system. | PHP (Symfony) | MIT |
+| **[Timefold Solver](https://github.com/TimefoldAI/timefold-solver)** [![GitHub stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers) | 📅 Open-source constraint-satisfaction AI solver widely used for employee shift rostering and workforce scheduling optimization. | Java / Python | Apache-2.0 |
+| **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) | 🟧 Free, open-source HRMS covering recruitment, onboarding, attendance, leave, payroll, performance, and asset management. | Python (Django) | LGPL-3.0 |
+| **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) | 🟠 Battle-tested open-source HRIS for personnel information management (PIM), leave, time, recruitment, and performance reviews. | PHP | GPL-3.0 |
+| **[OpenCATS](https://github.com/opencats/OpenCATS)** [![GitHub stars](https://img.shields.io/github/stars/opencats/OpenCATS?style=social&color=white)](https://github.com/opencats/OpenCATS/stargazers) | 🎯 Open-source Applicant Tracking System (ATS) for job postings, candidate pipelines, resume parsing, and hiring workflows. | PHP | CPL-1.0 |
+| **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers) | 🧊 Lightweight open-source HR management system for SMEs with employee records, attendance, leave, and travel/expense tracking. | PHP / JS | GPL-3.0 |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-HCM-Platform&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-HCM-Platform&Date)
+
+---
+
+## 💖 Support
+
+If you find this curated Cloud HCM Platform directory helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🐛 **Opening an issue** for outdated pricing, new platforms, or broken links
+- 💬 **Joining our [Discord](https://discord.gg/jc4xtF58Ve)** community
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please feel free to submit a Pull Request:
+1. Fork the repository
+2. Add or update a SaaS or Open-Source Cloud HCM platform with verified pricing, free tier limits, and links
+3. Ensure tables remain sorted by Company Size (SaaS) or GitHub Stars (Open-Source) descending
+4. Open a Pull Request with a clear summary of changes
+
+---
+
+## ⚖️ Disclaimer
+
+All product names, logos, and brands are property of their respective owners. Pricing, free tier limits, and company valuations/market caps are provided for informational benchmarking and may change over time—always verify directly with the vendor.

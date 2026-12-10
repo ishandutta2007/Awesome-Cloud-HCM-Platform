@@ -56,21 +56,13 @@ This repository tracks the modern Cloud HCM Platform landscape across two distin
 
 
 - [💡 Core Cloud HCM Platform Concepts](#-core-cloud-hcm-platform-concepts)
-
 - [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
-
 - [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
-
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
-
   - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
-
 - [📈 Star History](#-star-history)
-
 - [💖 Support](#-support)
-
 - [🤝 How to Contribute](#-how-to-contribute)
-
 - [⚖️ Disclaimer](#️-disclaimer)
 
 
@@ -84,13 +76,9 @@ This repository tracks the modern Cloud HCM Platform landscape across two distin
 
 
 | Concept / Pillar | Full Form / Mechanism | Primary Focus |
-
 |:---|:---|:---|
-
 | **Global Core HR & Skills Graph** | Unified Employee System of Record & AI Skills Ontology | 🌐 Centralizing organizational hierarchies, localization rules across 100+ countries, and internal talent mobility. |
-
 | **Talent Lifecycle & Experience** | ATS Recruiting, Onboarding, 360° Performance & LMS | 🎯 Managing candidate pipelines, structured reviews, compensation cycles, and continuous employee learning. |
-
 | **WFM, Payroll & Identity Sync** | Shift Scheduling, Continuous Payroll & SCIM Provisioning | ⚡ Connecting time/attendance and labor compliance directly to payroll runs and automated IT app access. |
 
 
@@ -120,25 +108,15 @@ Below is a detailed comparison of commercial Cloud HCM Platforms across enterpri
 
 
 | Product | Company Size (Valuation / Funding / Scale) | Focus & Core Features | Core HCM & Talent Modules | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
-
 |:---|:---|:---|:---|:---|:---|
-
 | **[Oracle Fusion Cloud HCM](https://oracle.com)** | **~$400B+ Parent Market Cap** (NYSE: ORCL) | 🏛️ Tier-1 enterprise cloud HCM suite connecting Global HR, Talent Management, Workforce Management, Payroll, and Embedded AI Agents. | Global HR (200+ jurisdictions), Recruiting, Learning, Compensation, Strategic Workforce Planning | **Quote-based** (Enterprise subscription starting ~$15–$30+/employee/month + modules) | **No permanent free tier**; tailored enterprise architecture briefing & solution tour |
-
 | **[SAP SuccessFactors](https://sap.com)** | **~$250B+ Market Cap** (NYSE: SAP; 280M+ cloud users) | 🏢 Global enterprise Human Experience Management (HXM) platform powered by SAP Joule AI, Talent Intelligence Hub, and localized Core HR. | Employee Central, Recruiting, Onboarding, Performance & Goals, Learning (LMS), Payroll | **Quote-based** (Starts around **~$12–$25+/employee/month** depending on selected HXM modules) | **No permanent free tier**; **14-day guided cloud trial** & SAP Discovery Center sandboxes |
-
 | **[ADP Cloud Platform (Workforce Now & Lyric)](https://adp.com)** | **~$115B+ Public Market Cap** (NASDAQ: ADP; 1M+ clients) | 🔴 Enterprise & mid-market cloud HCM platform combining flexible organization modeling, AI insights, global payroll, and compliance. | Core HR, Global Payroll (140+ countries), Benefits, Talent, Time & Attendance, DataCloud | **Quote-based** (Starts around **~$8–$18/employee/month** + base platform fee) | **No permanent free tier**; interactive product tours and custom HCM ROI assessment |
-
 | **[Workday HCM](https://workday.com)** | **~$65B–$75B+ Public Market Cap** (NASDAQ: WDAY) | ☀️ Unified enterprise cloud HCM, Skills Cloud, and Workforce Management platform built on a single dimensional data core with Illuminate AI. | Global HRIS, Talent & Skills Marketplace, Compensation, Recruiting, Learning, Peakon Voice | **Quote-based** (Annual enterprise subscription priced by organization headcount & modules) | **No permanent free tier**; interactive quick-demos and custom enterprise business-case review |
-
 | **[UKG Pro](https://ukg.com)** | **~$22B+ Valuation** (Hellman & Friedman / Blackstone backed) | 🟢 Enterprise cloud HCM and Workforce Management suite renowned for frontline employee scheduling, People Assist AI, and global payroll. | Core HR, UKG Pro Workforce Management, Talent, Recruiting, Learning, Great Place To Work Hub | **Quote-based** (Enterprise per-employee-per-month subscription scaled by headcount & WFM) | **No permanent free tier**; personalized guided walkthrough and custom suite scoping |
-
 | **[Rippling](https://rippling.com)** | **$13.5B+ Valuation** ($1.4B+ raised, private decacorn) | 🟡 Unified Workforce Platform uniting HCM, global payroll, benefits, IT device/app management, and corporate spend in one employee graph. | Core HRIS, Recruiting (ATS), Performance, Learning, Global Payroll & EOR, IT & Spend | **Quote-based** (Starts at **$8/user/month** core platform + modular HCM, Payroll, IT & Spend add-ons) | **No permanent free tier**; tailored interactive demo and custom stack pricing quote |
-
 | **[Dayforce (formerly Ceridian)](https://dayforce.com)** | **~$9B–$11B+ Public Market Cap** (NYSE: DAY) | 🔵 Single-application global cloud HCM platform featuring continuous real-time payroll calculation, complex WFM, and career pathing. | Core HR, Continuous Payroll, Workforce Management, Talent Intelligence, Benefits | **Quote-based** (Enterprise per-employee-per-month subscription scaled by modules & regions) | **No permanent free tier**; tailored enterprise discovery session and solution demo |
-
 | **[Paycor (Paychex)](https://paycor.com)** | **~$4.1B Acquisition Scale** (Acquired by Paychex, NASDAQ: PAYX) | 🟠 Cloud HCM and payroll platform built specifically for leaders with guided talent development, recruiting, and workforce management. | Core HR, Payroll, Recruiting, Onboarding, Performance, Learning, Compensation & Analytics | **Quote-based** (Tiered Basic, Essential, Core & Complete plans starting ~$12–$22/employee/mo) | **No permanent free tier**; interactive guided product tour and custom quote |
-
 | **[HiBob (Bob)](https://hibob.com)** | **$2.45B Valuation** ($574M+ raised, Series D unicorn) | 🌸 Modern, culture-first cloud HCM designed for mid-sized and multinational companies with global payroll hub and compensation tools. | Core HR, Payroll Hub, Compensation Management, 360° Performance, Engagement, Workforce Planning | **Quote-based** (Starts around **~$12–$20/employee/month** billed annually by module bundle) | **No permanent free tier**; interactive guided demo and custom HRIS evaluation |
 
 
